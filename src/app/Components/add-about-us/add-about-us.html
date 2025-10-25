@@ -1,0 +1,21 @@
+<form  (ngSubmit)="onSubmit()">
+  <label>Title:</label>
+  <input name="Title" [(ngModel)]="aboutUs.Title" />
+  <label>Description:</label>
+  <textarea  name="Description" [(ngModel)]="aboutUs.Description"></textarea>
+
+  <label>Domain Name:</label>
+  <input  name="DomainName" [(ngModel)]="aboutUs.DomainName" />
+
+  <label>IP Address:</label>
+  <input name="IP" [(ngModel)]="aboutUs.IP" />
+   
+
+  <label>Institute ID:</label>
+  <input type="number" name="InsId" [(ngModel)]="aboutUs.InsId" />
+
+  <label>Branch ID:</label>
+  <input type="number" name="InsBranchId" [(ngModel)]="aboutUs.InsBranchId" />
+
+  <button type="submit" >Save</button>
+</form>
